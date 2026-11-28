@@ -65,23 +65,24 @@ Most of my work revolves around **distributed systems, container orchestration, 
 
 ## 👨‍⚖️ Online Judge Platform
 
-<img src="https://raw.githubusercontent.com/naman22a/online-judge-platform/refs/heads/master/assets/architecture.png" alt="Architecture Diagram" height="150" width="300" />
+<img src="https://raw.githubusercontent.com/naman22a/oj/refs/heads/master/docs/oj.png" alt="Architecture Diagram" height="150" width="300" />
 
-🔗 https://github.com/naman22a/online-judge-platform
+🔗 https://github.com/naman22a/oj
 
-A **scalable LeetCode-style Online Judge** built using a **distributed microservices architecture**.
+A **LeetCode-style Online Judge platform** built with a **TypeScript backend, asynchronous job processing, and Docker-based code execution**.
 
 **Tech Stack**
 
-React • TypeScript • NestJS • PostgreSQL • Redis • Docker • Kubernetes • BullMQ
+React • TypeScript • Fastify • PostgreSQL • MikroORM • Redis • BullMQ • Docker • Docker Compose • GitHub Actions
 
-**Key highlights**
+**Key Highlights**
 
-- Designed a **7-service microservices architecture** behind an API Gateway.
-- Built a **secure code execution engine using Kubernetes Jobs** to run untrusted code in isolated containers.
-- Implemented **asynchronous submission processing using Redis + BullMQ workers**.
-- Sustained **500 concurrent virtual users** and **2,800+ requests/sec** during k6 load testing with **P95 latency of 206 ms**.
-- Added reliability mechanisms including **idempotent APIs, retry-safe execution, and dead-letter queues**.
+- Designed a backend architecture with separate **API and worker processes** for handling submissions asynchronously.
+- Built a **Docker-based code execution engine** to run untrusted C++, Java, Python, and JavaScript submissions in isolated containers.
+- Implemented asynchronous submission processing using **Redis and BullMQ**.
+- Automated testing, Docker image publishing, and production deployment using **GitHub Actions and a self-hosted runner**.
+- Implemented reliability mechanisms including **idempotent submission APIs, retry handling, and queue-based processing**.
+- Load-tested the submission API with **500 concurrent virtual users**, sustaining **530+ requests/sec**, with **100% HTTP success rate and 1.11s P95 latency** over a 5-minute test.
 
 ---
 
