@@ -79,10 +79,10 @@ ECR](https://img.shields.io/badge/Amazon%20ECR-FF9900?style=for-the-badge&logo=a
 
 ## 👨‍⚖️ Online Judge Platform
 
-`<img src="https://raw.githubusercontent.com/naman22a/oj/refs/heads/master/docs/oj.png" alt="Online Judge architecture diagram" height="150" width="300" />`{=html}
+<img src="https://raw.githubusercontent.com/naman22a/oj/refs/heads/master/docs/oj.png" alt="Online Judge architecture diagram" height="150" width="300" />
 
-🔗 **Repository:** https://github.com/naman22a/oj\
-🔗 **Live Demo:** https://judge.namanarora.xyz/
+🔗 **Repository:** https://github.com/naman22a/oj
+🔗 **Live Demo:** https://judge.namanarora.xyz
 
 A LeetCode-style online judge supporting C++, Java, Python, and
 JavaScript, with asynchronous submission processing and isolated
@@ -110,6 +110,9 @@ Docker Compose · GitHub Actions
 ------------------------------------------------------------------------
 
 ## 📚 DevDocs AI
+
+🔗 **Repository:** https://github.com/naman22a/devdocs-ai
+🔗 **Live Demo:** https://devdocs.namanarora.xyz
 
 A RAG-based documentation assistant that answers questions using
 ingested technical documentation and provides source citations.
@@ -183,15 +186,18 @@ GitHub Actions · AWS OIDC · CloudWatch
 # 📬 Connect With Me
 
 ::: {align="center"}
-`<a href="https://www.linkedin.com/in/naman22a">`{=html}
-`<img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>`{=html}
-`</a>`{=html} `<a href="https://github.com/naman22a">`{=html}
-`<img src="https://img.shields.io/badge/GitHub-181717.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>`{=html}
-`</a>`{=html} `<a href="mailto:namanarora1022@gmail.com">`{=html}
-`<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>`{=html}
-`</a>`{=html} `<a href="https://namanarora.xyz">`{=html}
-`<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge" alt="Portfolio"/>`{=html}
-`</a>`{=html}
+<a href="https://www.linkedin.com/in/naman22a">
+    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="https://github.com/naman22a">
+    <img src="https://img.shields.io/badge/GitHub-181717.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<a href="mailto:namanarora1022@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+<a href="https://namanarora.xyz">
+<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge" alt="Portfolio"/>
+</a>
 :::
 
 ------------------------------------------------------------------------
