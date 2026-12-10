@@ -196,4 +196,5 @@ GitHub Actions · AWS OIDC · CloudWatch
 
 ------------------------------------------------------------------------
 
-⭐ *I enjoy building reliable backend systems, practical AI tools, and automated cloud infrastructure.*
+⭐ *I enjoy building reliable backend systems, practical AI tools, and
+automated cloud infrastructure.*
