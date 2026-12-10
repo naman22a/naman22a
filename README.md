@@ -134,7 +134,7 @@ TypeScript
 
 ## 🔵🟢 AWS Blue-Green Deployment
 
-`<img src="https://raw.githubusercontent.com/naman22a/blue-green-deployment-on-aws/master/docs/images/01-architecture.png" alt="AWS blue-green deployment architecture" height="150" width="300" />`{=html}
+<img src="https://raw.githubusercontent.com/naman22a/blue-green-deployment-on-aws/master/docs/images/01-architecture.png" alt="AWS blue-green deployment architecture" height="150" width="300" />
 
 🔗 **Repository:**
 https://github.com/naman22a/blue-green-deployment-on-aws
@@ -185,7 +185,6 @@ GitHub Actions · AWS OIDC · CloudWatch
 
 # 📬 Connect With Me
 
-::: {align="center"}
 <a href="https://www.linkedin.com/in/naman22a">
     <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
@@ -198,7 +197,6 @@ GitHub Actions · AWS OIDC · CloudWatch
 <a href="https://namanarora.xyz">
 <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge" alt="Portfolio"/>
 </a>
-:::
 
 ------------------------------------------------------------------------
 
